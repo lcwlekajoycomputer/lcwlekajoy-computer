@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lekajoy Computer World - Cyber Cafe & Services</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #0d6efd;
+            --secondary-color: #28a745;
+            --accent-color: #ffc107;
+            --dark-color: #212529;
+            --light-color: #f8f9fa;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .navbar {
+            background-color: var(--primary-color);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .navbar-brand, .nav-link {
+            color: white !important;
+            font-weight: 600;
+        }
+        
+        .nav-link:hover {
+            color: var(--accent-color) !important;
+        }
+        
+        .hero-section {
+            background: linear-gradient(135deg, #0d6efd 0%, #28a745 100%);
+            color: white;
+            padding: 80px 0;
+            text-align: center;
+        }
+        
+        .hero-section h1 {
+            font-size: 2.8rem;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .hero-section p {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .service-card {
+            border: none;
+            border-radius: 12px;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            margin-bottom: 30px;
+            background-color: white;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            height: 100%;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+        }
+        
+        .service-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        
+        .service-card-body {
+            padding: 20px;
+        }
+        
+        .service-card-title {
+            color: var(--primary-color);
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+        
+        .service-card-text {
+            color: #555;
+        }
+        
+        .btn-primary {
+            background-color: var(--primary-color);
+            border-color: var(--primary-color);
+            transition: all 0.3s ease;
+        }
+        
+        .btn-primary:hover {
+            background-color: #0b5ed7;
+            border-color: #0b5ed7;
+            transform: translateY(-2px);
+        }
+        
+        .contact-info {
+            background-color: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            margin-top: 30px;
+        }
+        
+        .contact-info h3 {
+            color: var(--primary-color);
+            margin-bottom: 20px;
+            border-bottom: 2px solid var(--accent-color);
+            padding-bottom: 10px;
+        }
+        
+        .footer {
+            background-color: var(--dark-color);
+            color: white;
+            padding: 30px 0;
+            margin-top: 50px;
+        }
+        
+        .footer a {
+            color: var(--accent-color);
+            text-decoration: none;
+        }
+        
+        .footer a:hover {
+            text-decoration: underline;
+        }
+        
+        .certification-badge {
+            background-color: var(--secondary-color);
+            color: white;
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-size: 0.9rem;
+            margin-right: 10px;
+        }
+        
+        .service-icon {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+        }
+        
+        @media (max-width: 768px) {
+            .hero-section h1 {
+                font-size: 2.2rem;
+            }
+            
+            .hero-section p {
+                font-size: 1rem;
+            }
+            
+            .service-card {
+                margin-bottom: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="fas fa-laptop me-2"></i>Lekajoy Computer World
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#services">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <h1>Welcome to Lekajoy Computer World</h1>
+            <p>Your trusted partner for comprehensive computer services, educational support, and government documentation services in Ijebu North, Ogun State, Nigeria.</p>
+            <a href="#services" class="btn btn-light btn-lg mt-3">Explore Our Services</a>
+        </div>
+    </section>
+
+    <!-- Certifications -->
+    <div class="container text-center my-4">
+        <span class="certification-badge">
+            <i class="fas fa-check-circle"></i> SMEDAN Registered
+        </span>
+        <span class="certification-badge">
+            <i class="fas fa-check-circle"></i> CAC Registered
+        </span>
+    </div>
+
+    <!-- Services Section -->
+    <section id="services" class="container my-5">
+        <h2 class="text-center mb-5" style="color: var(--dark-color);">Our Services</h2>
+        
+        <div class="row">
+            <!-- Service 1 -->
+            <div class="col-md-4">
+                <div class="service-card">
+                    <div class="text-center p-4">
+                        <i class="fas fa-paint-brush service-icon"></i>
+                    </div>
+                    <div class="service-card-body">
+                        <h3 class="service-card-title">Graphics Design</h3>
+                        <p class="service-card-text">Professional graphic design services for businesses, individuals, and organizations. We create logos, flyers, banners, and other visual materials to help you stand out.</p>
+                        <a href="mailto:lcwlekajoycomputerworld@gmail.com?subject=Graphics Design Request" class="btn btn-primary w-100">Request Service</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Service 2 -->
+            <div class="col-md-4">
+                <div class="service-card">
+                    <div class="text-center p-4">
+                        <i class="fas fa-file-alt service-icon"></i>
+                    </div>
+                    <div class="service-card-body">
+                        <h3 class="service-card-title">Reports & Research</h3>
+                        <p class="service-card-text">Comprehensive report writing and research services for academic, business, and personal needs. We help you create well-structured, properly cited documents.</p>
+                        <a href="mailto:lcwlekajoycomputerworld@gmail.com?subject=Reports & Research Request" class="btn btn-primary w-100">Request Service</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Service 3 -->
+            <div class="col-md-4">
+                <div class="service-card">
+                    <div class="text-center p-4">
+                        <i class="fas fa-graduation-cap service-icon"></i>
+                    </div>
+                    <div class="service-card-body">
+                        <h3 class="service-card-title">University Admission Services</h3>
+                        <p class="service-card-text">Assistance with Post UTME registration, computer-based tests, and admission processes for Nigerian and international universities. We guide you through every step.</p>
+                        <a href="mailto:lcwlekajoycomputerworld@gmail.com?subject=University Admission Services Request" class="btn btn-primary w-100">Request Service</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Service 4 -->
+            <div class="col-md-4">
+                <div class="service-card">
+                    <div class="text-center p-4">
+                        <i class="fas fa-book service-icon"></i>
+                    </div>
+                    <div class="service-card-body">
+                        <h3 class="service-card-title">Academic Assignment Solutions</h3>
+                        <p class="service-card-text">Expert solutions for assignments from local and international students. We provide guidance and support for various academic subjects and levels.</p>
+                        <a href="mailto:lcwlekajoycomputerworld@gmail.com?subject=Assignment Solutions Request" class="btn btn-primary w-100">Request Service</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Service 5 -->
+            <div class="col-md-4">
+                <div class="service-card">
+                    <div class="text-center p-4">
+                        <i class="fas fa-building service-icon"></i>
+                    </div>
+                    <div class="service-card-body">
+                        <h3 class="service-card-title">CAC Services</h3>
+                        <p class="service-card-text">Company registration, business name registration, and other Corporate Affairs Commission services. We simplify the process for entrepreneurs and business owners.</p>
+                        <a href="mailto:lcwlekajoycomputerworld@gmail.com?subject=CAC Services Request" class="btn btn-primary w-100">Request Service</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Service 6 -->
+            <div class="col-md-4">
+                <div class="service-card">
+                    <div class="text-center p-4">
+                        <i class="fas fa-id-card service-icon"></i>
+                    </div>
+                    <div class="service-card-body">
+                        <h3 class="service-card-title">NIN Services</h3>
+                        <p class="service-card-text">NIN reprinting, validation, IPE clearing, and modification of personal information (name, phone number, address, date of birth). Fast and reliable service.</p>
+                        <a href="mailto:lcwlekajoycomputerworld@gmail.com?subject=NIN Services Request" class="btn btn-primary w-100">Request Service</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="container my-5">
+        <div class="row">
+            <div class="col-lg-6">
+                <div class="contact-info">
+                    <h3><i class="fas fa-map-marker-alt me-2"></i>Location & Contact</h3>
+                    <p><strong>Address:</strong> Ijebu North, Ogun State, Nigeria</p>
+                    <p><strong>Email:</strong> <a href="mailto:lcwlekajoycomputerworld@gmail.com">lcwlekajoycomputerworld@gmail.com</a></p>
+                    <p><strong>Business Registration:</strong> SMEDAN & CAC Registered</p>
+                    
+                    <h4 class="mt-4"><i class="fas fa-envelope me-2"></i>Send Us a Message</h4>
+                    <p>Click any "Request Service" button on our services to send us an email with your request details. We'll respond promptly to assist you.</p>
+                    
+                    <div class="alert alert-info mt-3">
+                        <i class="fas fa-info-circle me-2"></i> All service requests are handled through email. Click any service button to send your request directly to our inbox.
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="contact-info">
+                    <h3><i class="fas fa-info-circle me-2"></i>About Lekajoy Computer World</h3>
+                    <p>Lekajoy Computer World is a fully registered cyber cafe and computer services center located in Ijebu North, Ogun State, Nigeria. We are proud to be registered with both SMEDAN and the Corporate Affairs Commission (CAC), ensuring our commitment to professionalism and quality service delivery.</p>
+                    
+                    <p>Our mission is to provide accessible, reliable, and affordable computer services to individuals, students, and businesses in our community. Whether you need help with academic work, government documentation, or professional design services, our team is here to support you.</p>
+                    
+                    <p>We pride ourselves on our customer-focused approach, attention to detail, and timely service delivery. At Lekajoy Computer World, we're not just providing services—we're building relationships and helping our clients achieve their goals.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container text-center">
+            <p>&copy; 2023 Lekajoy Computer World. All rights reserved.</p>
+            <p>SMEDAN & CAC Registered Cyber Cafe and Computer Services Center</p>
+            <p>
+                <a href="mailto:lcwlekajoycomputerworld@gmail.com">
+                    <i class="fas fa-envelope me-1"></i> lcwlekajoycomputerworld@gmail.com
+                </a>
+            </p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
